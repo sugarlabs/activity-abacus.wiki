@@ -108,8 +108,6 @@ carry 10 to the right
 [Abacus-minus-6.png]()
 20–6=14
 
-***
-
 [Abacus-minus-10.png]()
 14–10=4
 
