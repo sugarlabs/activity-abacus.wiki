@@ -17,7 +17,7 @@
 [ Activity](http://activities.sugarlabs.org/en-US/sugar/addon/4293/) | [Source](http://git.sugarlabs.org/projects/abacus/repos/mainline)
 
 # Using Abacus
-
+[Sugar 0.106 documentation](https://help.sugarlabs.org/en/abacus.html)
 ## Clearing the abacus 
 
 Before you start an arithmetic operation, you need to "clear" the abacus. The upper beads should be positioned against the top of the frame and the lower beads should be positioned against the bottom of the frame. This is the default position for the abacus when you launch the activity.
