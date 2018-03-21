@@ -1,1 +1,1 @@
-![Sugarlabs](https://goo.gl/images/dJHzBq)
+![Logo](https://goo.gl/images/hQX1GY)
