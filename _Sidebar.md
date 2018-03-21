@@ -1,0 +1,1 @@
+![Sugarlabs](https://goo.gl/images/dJHzBq)
